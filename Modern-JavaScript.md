@@ -314,24 +314,24 @@ console.log(user + ' ' + lastName + ', ' + age + ', ' + message)
  
     Variables, declared with var, are either function-scoped or global-scoped. They are visible through blocks. For example in the screenshot below it is evident that `var` ignores code blocks, we’ve got a global variable `test`.
 
-    ![alt text](image-4.png)![var-scope](C:\Users\divya\Desktop\Coding-course\M4C8-Assignemnet\image-4.png)
+    ![var-scope](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-4.png)
 
     If we used `let test` instead of `var test`, then the variable would only be visible inside the `if` loop:
 
-    ![alt text](image-5.png)
+    ![let-scope](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-5.png)
 
     The same thing is true for loops, `var` cannot be block- or loop-local. If a code block is inside a function, then `var` becomes a function-level variable, an example is shown in the screenshot:
     
-    ![alt text](image-2.png)
+    ![var-scope](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-2.png)
 
 2. `var` tolerates redeclarations
 If we declare the same variable with `let` twice in the same scope, that’s an error:
 
-    ![alt text](image-6.png)
+    ![let-redeclaration](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-6.png)
 
     With `var`, we can redeclare a variable any number of times. If we use `var` with an already-declared variable, it’s just ignored:
 
-    ![alt text](image-7.png)
+    ![var-redeclaration](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-7.png)
 
     In princple, A variable should be declared only once. A repeated declaration of the same variable should lead to an error as is th case when using `let`.
 
@@ -372,12 +372,12 @@ const myBirthday = '18.04.1680';
 ```
 Variables declared using `const `are called “constants”. They cannot be reassigned. An attempt to do so would cause an error:
 
-![alt text](image-8.png)
+![const-redeclaration](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-8.png)
 
 Just like `let`, `const` is also block-scoped and variables declared with `const` are hoisted but not initialized. Variables defined using `const` cannot be re-declared or updated within the same scope.
 
 To uderstand the difference between the variable scope lets look at the example in the screaanshot : 
-![alt text](image-9.png)
+![var-let-const-comparison](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-9.png)
 As can be seen neither,  `let` or `const` variables are accessible outside the `if` block.
 
 #### Best Practices
@@ -789,7 +789,7 @@ A promise can be in one of three states:
 - Rejected: The promise has been rejected with an error.
 
 
-![alt text](image-10.png)
+![promise-states](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-10.png)
 
 #### Promise Methods
 Promises support several methods that allow you to handle the different states of a promise. For example: 
@@ -827,7 +827,7 @@ Here a promise is used to display the category of the question accesed from a da
 "Entertainment: Video Games"
 ```
 For example if the database is not available then the promise fails and an error will be displayed as in the screenshot below.
-![alt text](image-11.png)
+![failed-promise](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-11.png)
 
 ## What do async and await do for us? <a name="section-8"></a>
 `async` and `await` are two keywords in JavaScript that simplify the process of handling asynchronous code, such as making network requests or performing tasks that take time to complete.  They help make asynchronous code easier to read and maintain by allowing you to write asynchronous code that looks and feels like synchronous code.
@@ -1004,6 +1004,6 @@ When `queryApis` is called, it executes the following steps:
 - The `posts` object is logged to the console using `console.log`
 If an error occurs during the asynchronous operation, the catch block is executed, logging the error object and a custom error message to the console as shown in the screenshot below: 
 
-![alt text](image-13.png)
+![await-async-error](https://github.com/dvirmani/M4C8-ModernJavaScript/blob/main/wiki_images/image-13.png)
 
 This code demonstrates how async and await functions can be used to handle asynchronous operations, such as making API requests, in a more readable and manageable way compared to using traditional callback functions or Promise chains.
