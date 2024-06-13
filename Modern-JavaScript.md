@@ -314,7 +314,7 @@ console.log(user + ' ' + lastName + ', ' + age + ', ' + message)
  
     Variables, declared with var, are either function-scoped or global-scoped. They are visible through blocks. For example in the screenshot below it is evident that `var` ignores code blocks, we’ve got a global variable `test`.
 
-    ![alt text](image-4.png)
+    ![alt text](image-4.png)![var-scope](C:\Users\divya\Desktop\Coding-course\M4C8-Assignemnet\image-4.png)
 
     If we used `let test` instead of `var test`, then the variable would only be visible inside the `if` loop:
 
