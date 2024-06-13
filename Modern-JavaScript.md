@@ -267,7 +267,7 @@ Output
 In the example, the loop will only skip the step where i = 5. 
 The `continue` statement can be used to skip over certain values or conditions within your loop, allowing the loop to run for the remaining iterations.
 
-## What are the differences between const, let and var?
+## What are the differences between const, let and var? <a name="section-2"></a>
 In JavaScript, `const`, `let`, and `var` are keywords used to declare variables, but they have different characteristics and behaviors. Understanding these differences is crucial for writing efficient and bug-free code. A variable in JavaScript can be defined as follows:
 
 ```javascript
@@ -385,7 +385,7 @@ Use `const `by Default: For variables that should not be reassigned. This helps 
 Use `let` for Variables that Change: When you need to reassign values, use `let`.
 Avoid `var`: Unless necessary for legacy code, prefer `let` and `const` for their block-scoping and reduced potential for errors.
 
-## What is an arrow function?
+## What is an arrow function?<a name="section-3"></a>
 
 Arrow functions are a concise way to write function expressions as they offer a shorter syntax compared to traditional function expressions making the code cleaner and easier to read.
 It’s called arrow functions because it looks like this:
@@ -485,7 +485,7 @@ Arrow functions are particularly useful in the following situations:
 - Event Handlers: Arrow functions can be used as event handlers, making them a good choice for handling events like button clicks or mouse movements.
 - Functional programming: They fit well with the functional programming style due to their concise syntax.
 
-## What is variable deconstruction?
+## What is variable deconstruction?<a name="section-4"></a>
 
 Variable deconstruction/destructuring is a powerful feature in JavaScript that allows you to unpack values from arrays or properties from objects into distinct variables. This feature simplifies the process of extracting specific data from complex data structures, making your code more readable and efficient. Lets look at some examples of variable deconstruction in JavaScript. 
 
@@ -565,7 +565,7 @@ This is incredibly important because if you didn't have a type of default settin
 In summary, deconstruction is a powerful feature in JavaScript that can greatly simplify the way you assign and use variables from objects and arrays. It is especially useful in modern JavaScript frameworks and libraries, where the handling of numerous parameters and settings is common. 
 
 
-## What does the spread operator do in JS?
+## What does the spread operator do in JS? <a name="section-5"></a>
 The spread operator, denoted by three dots `...`, is a versatile and powerful feature in JavaScript that allows you to expand iterables (like arrays) into individual elements, and also to combine multiple objects into one.
 The syntax for using the spread operator is as follows:
 ```javascript
@@ -633,7 +633,7 @@ To conclude, The spread operator is a versatile and powerful feature in JavaScri
 By using the spread operator, you can write more concise, readable, and efficient code, making it an essential tool for any JavaScript developer.
 
 
-## What is object-oriented programming?
+## What is object-oriented programming? <a name="section-6"></a>
 Object-Oriented Programming (OOP) is a programming focuses on creating objects that contain both data (properties) and code (methods). OOP helps in structuring complex code. It provides a clear modular structure for programs which makes it good for defining abstract data types where implementation details are hidden and the unit has a clearly defined interface. In JavaScript, while it doesn't have classes in the traditional sense like other OOP languages, it still supports many OOP concepts through the use of objects, prototypes, and constructors.
 The main concepts of OOP in JavaScript are as follows:
 1. Objects: An object is a collection of related data and/or functionality. In JavaScript, almost everything is an object.
@@ -753,7 +753,8 @@ pet.speak(); //Output:  This dog barks
 
 ```
 In the example above, you have a base `class` called `Animal` with a method `speak()` that returns a generic string “This animal speaks” and you have a derived `class` called `Dog` that extends the `Animal` class. The `Dog` class provides its own implementation of the `speak()` method, returning “This dog barks” instead. When you create an instance of `Dog` and call `speak()`, the method from the `Dog` class is used, not the one from `Animal`. This is because the `Dog` class has overridden the `speak()` method. Polymorphism allows `Dog` objects to be treated as `Animal` objects but still behave like `Dog` objects when it comes to their behavior. This is useful in many scenarios, such as when you have a collection of `Animal` objects but each might be a different subclass (Dog, Cat, etc.), and you want each to speak in its own way when iterated over and the `speak()` method is called.
-## What is a promise in JS?
+
+## What is a promise in JS? <a name="section-7"></a>
 Promises in JavaScript are a tool for handling asynchronous operations, which are operations that take some time to complete, such as network requests or database queries. They allow you to write code that assumes a value will be available at some point in the future, without stopping the entire program to wait for that value. Promises are primarily used for 
 - Handling asynchronous Operations like reading files, network requests, or any task that takes time to complete.
 - Chaining: Promises can be chained, making it easier to write sequences of asynchronous operations that depend on each other.
@@ -828,7 +829,7 @@ Here a promise is used to display the category of the question accesed from a da
 For example if the database is not available then the promise fails and an error will be displayed as in the screenshot below.
 ![alt text](image-11.png)
 
-## What do async and await do for us?
+## What do async and await do for us? <a name="section-8"></a>
 `async` and `await` are two keywords in JavaScript that simplify the process of handling asynchronous code, such as making network requests or performing tasks that take time to complete.  They help make asynchronous code easier to read and maintain by allowing you to write asynchronous code that looks and feels like synchronous code.
 ##### The `async` Keyword
 The `async` keyword is used to declare an asynchronous function, which returns a `Promise`. When you mark a function as `async`, it wraps the returned value in a `Promise`. 
